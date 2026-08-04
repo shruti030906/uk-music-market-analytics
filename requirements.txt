@@ -5,4 +5,5 @@ plotly
 networkx
 pyvis
 scipy
+statsmodels
 gdown
